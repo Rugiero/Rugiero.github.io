@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.6.9)  23 DEC 2026 03:51
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2024.9.21)  13 DEC 2026 22:01
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -331,9 +331,7 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
 \lthtmlwrite=\write5
 (/usr/share/texmf/tex/latex/preview/preview.sty
 Package: preview 2023/01/17 13.2 (AUCTeX/preview-latex)
-(/usr/share/texlive/texmf-dist/tex/generic/luatex85/luatex85.sty
-Package: luatex85 2016/06/15 v1.4 pdftex aliases for luatex
-) (/usr/share/texmf/tex/latex/preview/prtightpage.def
+(/usr/share/texmf/tex/latex/preview/prtightpage.def
 \PreviewBorder=\dimen184
 )
 \pr@snippet=\count302
@@ -428,1433 +426,1012 @@ latex2htmlLength oddsidemargin=62.0pt
 
 latex2htmlLength evensidemargin=62.0pt
 
-<me1.jpg, id=4, 501.875pt x 282.05376pt>
-File: me1.jpg Graphic file (type jpg)
-<use me1.jpg>
-Package pdftex.def Info: me1.jpg  used on input line 148.
-(pdftex.def)             Requested size: 345.0pt x 193.89856pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 148--149
-[][] 
- []
-
-
-:tex2html_wrap1927:lthtmlCropMarkHeight:=199.89856pt
-
-:tex2html_wrap1927:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-Preview: Tightpage -32890 -32890 32890 32890
-[1 <./me1.jpg>]
-<SGandML.png, id=9, 246.65529pt x 246.65529pt>
-File: SGandML.png Graphic file (type png)
-<use SGandML.png>
-Package pdftex.def Info: SGandML.png  used on input line 161.
-(pdftex.def)             Requested size: 345.0pt x 345.04028pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 161--162
-[][] 
- []
-
-
-:tex2html_wrap1938:lthtmlCropMarkHeight:=351.04028pt
-
-:tex2html_wrap1938:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[2 <./SGandML.png>]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 168
+LaTeX Font Info:    Trying to load font information for U+msa on input line 156
 .
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 168
+LaTeX Font Info:    Trying to load font information for U+msb on input line 156
 .
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
 
-:tex2html_wrap_inline1940:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_inline2046:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap_inline1940:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[3{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
+:tex2html_wrap_inline2046:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+Preview: Tightpage -32890 -32890 32890 32890
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
 
-:tex2html_wrap_inline1942:lthtmlCropMarkHeight:=14.14003pt
+:tex2html_wrap_inline2048:lthtmlCropMarkHeight:=14.14003pt
 
-:tex2html_wrap_inline1942:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2048:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[2]
+
+:tex2html_wrap_inline2050:lthtmlCropMarkHeight:=14.14003pt
+
+:tex2html_wrap_inline2050:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[3]
+
+:tex2html_wrap_inline2052:lthtmlCropMarkHeight:=12.44444pt
+
+:tex2html_wrap_inline2052:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
 [4]
 
-:tex2html_wrap_inline1944:lthtmlCropMarkHeight:=14.14003pt
+:tex2html_wrap_inline2054:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap_inline1944:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_inline2054:lthtmlCropMarkDepth:=0.83333pt:1ex:=4.30554pt
 [5]
 
-:tex2html_wrap_inline1946:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_inline2056:lthtmlCropMarkHeight:=12.88586pt
 
-:tex2html_wrap_inline1946:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+:tex2html_wrap_inline2056:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
 [6]
 
-:tex2html_wrap_inline1948:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_inline2058:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline1948:lthtmlCropMarkDepth:=0.83333pt:1ex:=4.30554pt
+:tex2html_wrap_inline2058:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [7]
 
-:tex2html_wrap_inline1950:lthtmlCropMarkHeight:=12.88586pt
+:tex2html_wrap_inline2060:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_inline1950:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+:tex2html_wrap_inline2060:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [8]
 
-:tex2html_wrap_inline1952:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2062:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline1952:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2062:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [9]
 
-:tex2html_wrap_inline1954:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2064:lthtmlCropMarkHeight:=12.83331pt
 
-:tex2html_wrap_inline1954:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_inline2064:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [10]
 
-:tex2html_wrap_inline1956:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2072:lthtmlCropMarkHeight:=15.83821pt
 
-:tex2html_wrap_inline1956:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2072:lthtmlCropMarkDepth:=2.56187pt:1ex:=4.30554pt
 [11]
 
-:tex2html_wrap_inline1958:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_inline2074:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline1958:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_inline2074:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [12]
-<SGandMLsysmod.png, id=63, 650.43pt x 501.072pt>
-File: SGandMLsysmod.png Graphic file (type png)
-<use SGandMLsysmod.png>
-Package pdftex.def Info: SGandMLsysmod.png  used on input line 227.
-(pdftex.def)             Requested size: 345.0pt x 265.78098pt.
 
-Overfull \hbox (15.0pt too wide) in paragraph at lines 227--228
-[][] 
- []
+:tex2html_wrap_inline2076:lthtmlCropMarkHeight:=14.14003pt
 
+:tex2html_wrap_inline2076:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[13]
 
-:tex2html_wrap1962:lthtmlCropMarkHeight:=271.78098pt
+:tex2html_wrap_inline2078:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap1962:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[13 <./SGandMLsysmod.png>]
-
-:tex2html_wrap_indisplay1967:lthtmlCropMarkHeight:=15.83821pt
-
-:tex2html_wrap_indisplay1967:lthtmlCropMarkDepth:=2.56187pt:1ex:=4.30554pt
+:tex2html_wrap_inline2078:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [14]
 
-:tex2html_wrap_inline1969:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2080:lthtmlCropMarkHeight:=15.16669pt
 
-:tex2html_wrap_inline1969:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2080:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [15]
 
-:tex2html_wrap_inline1971:lthtmlCropMarkHeight:=14.14003pt
+:tex2html_wrap_inline2082:lthtmlCropMarkHeight:=12.83331pt
 
-:tex2html_wrap_inline1971:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2082:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [16]
 
-:tex2html_wrap_inline1973:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2084:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline1973:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2084:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [17]
 
-:tex2html_wrap_inline1975:lthtmlCropMarkHeight:=15.16669pt
+:tex2html_wrap_indisplay2085:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline1975:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2085:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [18]
 
-:tex2html_wrap_inline1977:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_indisplay2086:lthtmlCropMarkHeight:=35.50027pt
 
-:tex2html_wrap_inline1977:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2086:lthtmlCropMarkDepth:=26.93184pt:1ex:=4.30554pt
 [19]
 
-:tex2html_wrap_inline1979:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_indisplay2087:lthtmlCropMarkHeight:=19.70952pt
 
-:tex2html_wrap_inline1979:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2087:lthtmlCropMarkDepth:=6.85951pt:1ex:=4.30554pt
 [20]
 
-:tex2html_wrap_indisplay1980:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2089:lthtmlCropMarkHeight:=12.83331pt
 
-:tex2html_wrap_indisplay1980:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2089:lthtmlCropMarkDepth:=1.35971pt:1ex:=4.30554pt
 [21]
 
-:tex2html_wrap_indisplay1981:lthtmlCropMarkHeight:=35.50027pt
+:tex2html_wrap_inline2091:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_indisplay1981:lthtmlCropMarkDepth:=26.93184pt:1ex:=4.30554pt
+:tex2html_wrap_inline2091:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
 [22]
 
-:tex2html_wrap_indisplay1982:lthtmlCropMarkHeight:=19.70952pt
+:tex2html_wrap_inline2095:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_indisplay1982:lthtmlCropMarkDepth:=6.85951pt:1ex:=4.30554pt
+:tex2html_wrap_inline2095:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
 [23]
 
-:tex2html_wrap_inline1984:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_inline2097:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline1984:lthtmlCropMarkDepth:=1.35971pt:1ex:=4.30554pt
+:tex2html_wrap_inline2097:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
 [24]
 
-:tex2html_wrap_inline1986:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_inline2099:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline1986:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+:tex2html_wrap_inline2099:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
 [25]
 
-:tex2html_wrap_inline1990:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2101:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline1990:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+:tex2html_wrap_inline2101:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [26]
 
-:tex2html_wrap_inline1992:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_inline2103:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_inline1992:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+:tex2html_wrap_inline2103:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [27]
 
-:tex2html_wrap_inline1994:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_inline2105:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline1994:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+:tex2html_wrap_inline2105:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
 [28]
 
-:tex2html_wrap_inline1996:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_inline2107:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_inline1996:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_inline2107:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [29]
 
-:tex2html_wrap_inline1998:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_indisplay2109:lthtmlCropMarkHeight:=14.64003pt
 
-:tex2html_wrap_inline1998:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2109:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [30]
 
-:tex2html_wrap_inline2000:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_indisplay2110:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2000:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2110:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [31]
 
-:tex2html_wrap_inline2002:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_indisplay2112:lthtmlCropMarkHeight:=14.64003pt
 
-:tex2html_wrap_inline2002:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2112:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [32]
 
-:tex2html_wrap_indisplay2004:lthtmlCropMarkHeight:=14.64003pt
+:tex2html_wrap_inline2119:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_indisplay2004:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2119:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [33]
 
-:tex2html_wrap_indisplay2005:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2121:lthtmlCropMarkHeight:=12.83331pt
 
-:tex2html_wrap_indisplay2005:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2121:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [34]
 
-:tex2html_wrap_indisplay2007:lthtmlCropMarkHeight:=14.64003pt
+:tex2html_wrap_inline2123:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_indisplay2007:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2123:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [35]
 
-:tex2html_wrap_inline2014:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2125:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2014:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_inline2125:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [36]
 
-:tex2html_wrap_inline2016:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_inline2127:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2016:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_inline2127:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [37]
 
-:tex2html_wrap_inline2018:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2133:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2018:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2133:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [38]
 
-:tex2html_wrap_inline2020:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2137:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap_inline2020:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2137:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [39]
-
-:tex2html_wrap_inline2022:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2022:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[40]
-
-:tex2html_wrap_inline2028:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2028:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[41]
-<channelconditionsignal1.png, id=191, 677.1699pt x 182.8431pt>
-File: channelconditionsignal1.png Graphic file (type png)
-<use channelconditionsignal1.png>
-Package pdftex.def Info: channelconditionsignal1.png  used on input line 403.
-(pdftex.def)             Requested size: 345.0pt x 93.15387pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 403--404
-[][] 
- []
-
-
-:tex2html_wrap2029:lthtmlCropMarkHeight:=99.15387pt
-
-:tex2html_wrap2029:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[42 <./channelconditionsignal1.png>]
-
-:tex2html_wrap_inline2033:lthtmlCropMarkHeight:=12.44444pt
-
-:tex2html_wrap_inline2033:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[43]
-
-:tex2html_wrap_inline2035:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2035:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[44]
-
-:tex2html_wrap_inline2037:lthtmlCropMarkHeight:=12.44444pt
-
-:tex2html_wrap_inline2037:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[45]
-<channelconditionestimate1.png, id=210, 688.0104pt x 257.2812pt>
-File: channelconditionestimate1.png Graphic file (type png)
-<use channelconditionestimate1.png>
-Package pdftex.def Info: channelconditionestimate1.png  used on input line 427.
-
-(pdftex.def)             Requested size: 345.0pt x 129.01323pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 427--428
-[][] 
- []
-
-
-:tex2html_wrap2045:lthtmlCropMarkHeight:=135.01323pt
-
-:tex2html_wrap2045:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[46 <./channelconditionestimate1.png>]
-
-:tex2html_wrap_inline2047:lthtmlCropMarkHeight:=12.44444pt
-
-:tex2html_wrap_inline2047:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[47]
-
-:tex2html_wrap_inline2049:lthtmlCropMarkHeight:=12.94444pt
-
-:tex2html_wrap_inline2049:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[48]
-
-:tex2html_wrap_inline2051:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2051:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[49]
-
-:tex2html_wrap_inline2053:lthtmlCropMarkHeight:=12.83331pt
-
-:tex2html_wrap_inline2053:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[50]
-
-:tex2html_wrap_inline2059:lthtmlCropMarkHeight:=12.83331pt
-
-:tex2html_wrap_inline2059:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[51]
-
-:tex2html_wrap_indisplay2061:lthtmlCropMarkHeight:=14.64003pt
-
-:tex2html_wrap_indisplay2061:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[52]
-
-:tex2html_wrap_inline2063:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2063:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[53]
-
-:tex2html_wrap_inline2065:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2065:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[54]
-
-:tex2html_wrap_inline2069:lthtmlCropMarkHeight:=14.14003pt
-
-:tex2html_wrap_inline2069:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[55]
-
-:tex2html_wrap_inline2075:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2075:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[56]
-
-:tex2html_wrap_inline2077:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2077:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[57]
-<channelconditionsignal2.png, id=262, 677.1699pt x 182.8431pt>
-File: channelconditionsignal2.png Graphic file (type png)
-<use channelconditionsignal2.png>
-Package pdftex.def Info: channelconditionsignal2.png  used on input line 499.
-(pdftex.def)             Requested size: 345.0pt x 93.15387pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 499--500
-[][] 
- []
-
-
-:tex2html_wrap2078:lthtmlCropMarkHeight:=99.15387pt
-
-:tex2html_wrap2078:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[58 <./channelconditionsignal2.png>]
-
-:tex2html_wrap_inline2084:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2084:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[59]
-<channelconditionestimate2.png, id=272, 688.7331pt x 257.2812pt>
-File: channelconditionestimate2.png Graphic file (type png)
-<use channelconditionestimate2.png>
-Package pdftex.def Info: channelconditionestimate2.png  used on input line 511.
-
-(pdftex.def)             Requested size: 345.0pt x 128.87582pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 511--512
-[][] 
- []
-
-
-:tex2html_wrap2094:lthtmlCropMarkHeight:=134.87582pt
-
-:tex2html_wrap2094:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[60 <./channelconditionestimate2.png>]
-<satelliteinterference.png, id=278, 1197.273pt x 869.649pt>
-File: satelliteinterference.png Graphic file (type png)
-<use satelliteinterference.png>
-Package pdftex.def Info: satelliteinterference.png  used on input line 519.
-(pdftex.def)             Requested size: 345.0pt x 250.5861pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 519--520
-[][] 
- []
-
-
-:tex2html_wrap2113:lthtmlCropMarkHeight:=256.5861pt
-
-:tex2html_wrap2113:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[61 <./satelliteinterference.png>]
-
-:tex2html_wrap_indisplay2117:lthtmlCropMarkHeight:=14.99002pt
-
-:tex2html_wrap_indisplay2117:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[62]
-
-:tex2html_wrap_inline2119:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2119:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[63]
-
-:tex2html_wrap_inline2121:lthtmlCropMarkHeight:=12.88889pt
-
-:tex2html_wrap_inline2121:lthtmlCropMarkDepth:=2.33333pt:1ex:=4.30554pt
-[64]
-
-:tex2html_wrap_inline2123:lthtmlCropMarkHeight:=12.44444pt
-
-:tex2html_wrap_inline2123:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[65]
-
-:tex2html_wrap_inline2125:lthtmlCropMarkHeight:=12.44444pt
-
-:tex2html_wrap_inline2125:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[66]
-
-:tex2html_wrap_indisplay2127:lthtmlCropMarkHeight:=24.01115pt
-
-:tex2html_wrap_indisplay2127:lthtmlCropMarkDepth:=14.15974pt:1ex:=4.30554pt
-[67]
-
-:tex2html_wrap_inline2129:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2129:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[68]
-
-:tex2html_wrap_inline2131:lthtmlCropMarkHeight:=12.94444pt
-
-:tex2html_wrap_inline2131:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
-[69]
-
-:tex2html_wrap_inline2133:lthtmlCropMarkHeight:=12.59525pt
-
-:tex2html_wrap_inline2133:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[70]
-
-:tex2html_wrap_inline2135:lthtmlCropMarkHeight:=12.94444pt
-
-:tex2html_wrap_inline2135:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[71]
 
 :tex2html_wrap_inline2139:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2139:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
-[72]
+:tex2html_wrap_inline2139:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[40]
 
-:tex2html_wrap_inline2141:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_inline2141:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap_inline2141:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[73]
+:tex2html_wrap_inline2141:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[41]
 
-:tex2html_wrap_inline2143:lthtmlCropMarkHeight:=12.15079pt
+:tex2html_wrap_inline2150:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap_inline2143:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[74]
+:tex2html_wrap_inline2150:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[42]
 
-:tex2html_wrap_inline2145:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2152:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_inline2145:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[75]
+:tex2html_wrap_inline2152:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[43]
 
-:tex2html_wrap_inline2147:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2154:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2147:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[76]
+:tex2html_wrap_inline2154:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[44]
 
-:tex2html_wrap_indisplay2149:lthtmlCropMarkHeight:=24.54108pt
+:tex2html_wrap_inline2156:lthtmlCropMarkHeight:=12.83331pt
 
-:tex2html_wrap_indisplay2149:lthtmlCropMarkDepth:=11.85919pt:1ex:=4.30554pt
-[77]
+:tex2html_wrap_inline2156:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[45]
 
-:tex2html_wrap_inline2151:lthtmlCropMarkHeight:=14.14003pt
+:tex2html_wrap_inline2162:lthtmlCropMarkHeight:=12.83331pt
 
-:tex2html_wrap_inline2151:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[78]
+:tex2html_wrap_inline2162:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[46]
 
-:tex2html_wrap_inline2153:lthtmlCropMarkHeight:=14.14003pt
+:tex2html_wrap_indisplay2164:lthtmlCropMarkHeight:=14.64003pt
 
-:tex2html_wrap_inline2153:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[79]
+:tex2html_wrap_indisplay2164:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[47]
 
-:tex2html_wrap_inline2157:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_inline2166:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2157:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[80]
+:tex2html_wrap_inline2166:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[48]
 
-:tex2html_wrap_inline2159:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2168:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2159:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[81]
+:tex2html_wrap_inline2168:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[49]
 
-:tex2html_wrap_inline2165:lthtmlCropMarkHeight:=14.14003pt
-
-:tex2html_wrap_inline2165:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[82]
-
-:tex2html_wrap_inline2167:lthtmlCropMarkHeight:=12.83331pt
-
-:tex2html_wrap_inline2167:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[83]
-
-:tex2html_wrap_indisplay2169:lthtmlCropMarkHeight:=19.20952pt
-
-:tex2html_wrap_indisplay2169:lthtmlCropMarkDepth:=8.3595pt:1ex:=4.30554pt
-[84]
-
-:tex2html_wrap_indisplay2170:lthtmlCropMarkHeight:=7.05554pt
-
-:tex2html_wrap_indisplay2170:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[85]
-
-:tex2html_wrap_inline2172:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_inline2172:lthtmlCropMarkHeight:=14.14003pt
 
 :tex2html_wrap_inline2172:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[86]
+[50]
 
-:tex2html_wrap_inline2176:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_inline2178:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2176:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[87]
+:tex2html_wrap_inline2178:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[51]
 
-! LaTeX Error: Unknown graphics extension: .gif.
+:tex2html_wrap_inline2180:lthtmlCropMarkHeight:=13.5pt
 
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.682 ...ics[width=\linewidth]{basebandgifK10.gif}
-                                                  %
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
+:tex2html_wrap_inline2180:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[52]
 
+:tex2html_wrap_inline2186:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap2180:lthtmlCropMarkHeight:=6.0pt
+:tex2html_wrap_inline2186:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[53]
 
-:tex2html_wrap2180:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[88]
+:tex2html_wrap_indisplay2217:lthtmlCropMarkHeight:=14.99002pt
 
-:tex2html_wrap_inline2184:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_indisplay2217:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[54]
 
-:tex2html_wrap_inline2184:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[89]
+:tex2html_wrap_inline2219:lthtmlCropMarkHeight:=13.5pt
 
-! LaTeX Error: Unknown graphics extension: .gif.
+:tex2html_wrap_inline2219:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[55]
 
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.694 ...hics[width=\linewidth]{basebandgifK0.gif}
-                                                  %
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
+:tex2html_wrap_inline2221:lthtmlCropMarkHeight:=12.88889pt
 
+:tex2html_wrap_inline2221:lthtmlCropMarkDepth:=2.33333pt:1ex:=4.30554pt
+[56]
 
-:tex2html_wrap2188:lthtmlCropMarkHeight:=6.0pt
+:tex2html_wrap_inline2223:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap2188:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[90]
+:tex2html_wrap_inline2223:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[57]
 
-:tex2html_wrap_inline2192:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_inline2225:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap_inline2192:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[91]
+:tex2html_wrap_inline2225:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[58]
 
-:tex2html_wrap_inline2198:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_indisplay2227:lthtmlCropMarkHeight:=24.01115pt
 
-:tex2html_wrap_inline2198:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[92]
+:tex2html_wrap_indisplay2227:lthtmlCropMarkDepth:=14.15974pt:1ex:=4.30554pt
+[59]
 
-:tex2html_wrap_inline2200:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_inline2229:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2200:lthtmlCropMarkDepth:=1.35971pt:1ex:=4.30554pt
-[93]
+:tex2html_wrap_inline2229:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[60]
 
-:tex2html_wrap_inline2206:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_inline2231:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_inline2206:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[94]
-<alphastablenoise.png, id=425, 876.27374pt x 657.45625pt>
-File: alphastablenoise.png Graphic file (type png)
-<use alphastablenoise.png>
-Package pdftex.def Info: alphastablenoise.png  used on input line 726.
-(pdftex.def)             Requested size: 345.0pt x 258.8547pt.
+:tex2html_wrap_inline2231:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
+[61]
 
-Overfull \hbox (15.0pt too wide) in paragraph at lines 726--727
-[][] 
- []
+:tex2html_wrap_inline2233:lthtmlCropMarkHeight:=12.59525pt
 
+:tex2html_wrap_inline2233:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[62]
 
-:tex2html_wrap2211:lthtmlCropMarkHeight:=264.8547pt
+:tex2html_wrap_inline2235:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap2211:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[95 <./alphastablenoise.png (PNG copy)>]
-<gaussiannoise.png, id=430, 876.27374pt x 657.45625pt>
-File: gaussiannoise.png Graphic file (type png)
-<use gaussiannoise.png>
-Package pdftex.def Info: gaussiannoise.png  used on input line 732.
-(pdftex.def)             Requested size: 345.0pt x 258.8547pt.
+:tex2html_wrap_inline2235:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[63]
 
-Overfull \hbox (15.0pt too wide) in paragraph at lines 732--733
-[][] 
- []
+:tex2html_wrap_inline2239:lthtmlCropMarkHeight:=13.5pt
 
+:tex2html_wrap_inline2239:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
+[64]
 
-:tex2html_wrap2212:lthtmlCropMarkHeight:=264.8547pt
+:tex2html_wrap_inline2241:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap2212:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[96 <./gaussiannoise.png (PNG copy)>]
+:tex2html_wrap_inline2241:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[65]
 
-:tex2html_wrap_inline2216:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2243:lthtmlCropMarkHeight:=12.15079pt
 
-:tex2html_wrap_inline2216:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[97]
+:tex2html_wrap_inline2243:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[66]
 
-:tex2html_wrap_inline2218:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_inline2245:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_inline2218:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[98]
+:tex2html_wrap_inline2245:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[67]
 
-:tex2html_wrap_indisplay2220:lthtmlCropMarkHeight:=14.7175pt
+:tex2html_wrap_inline2247:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_indisplay2220:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[99]
+:tex2html_wrap_inline2247:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[68]
 
-:tex2html_wrap_inline2222:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2249:lthtmlCropMarkHeight:=24.54108pt
 
-:tex2html_wrap_inline2222:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[100]
+:tex2html_wrap_indisplay2249:lthtmlCropMarkDepth:=11.85919pt:1ex:=4.30554pt
+[69]
 
-:tex2html_wrap_inline2224:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_inline2251:lthtmlCropMarkHeight:=14.14003pt
 
-:tex2html_wrap_inline2224:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[101]
-<poissononsphere.jpg, id=457, 120.45pt x 121.8954pt>
-File: poissononsphere.jpg Graphic file (type jpg)
-<use poissononsphere.jpg>
-Package pdftex.def Info: poissononsphere.jpg  used on input line 770.
-(pdftex.def)             Requested size: 345.0pt x 349.17432pt.
+:tex2html_wrap_inline2251:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[70]
 
-Overfull \hbox (15.0pt too wide) in paragraph at lines 770--771
-[][] 
- []
+:tex2html_wrap_inline2253:lthtmlCropMarkHeight:=14.14003pt
 
+:tex2html_wrap_inline2253:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[71]
 
-:tex2html_wrap2228:lthtmlCropMarkHeight:=355.17432pt
+:tex2html_wrap_inline2257:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap2228:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[102 <./poissononsphere.jpg>]
-<interferenceenvironment.png, id=462, 376.40625pt x 274.02374pt>
-File: interferenceenvironment.png Graphic file (type png)
-<use interferenceenvironment.png>
-Package pdftex.def Info: interferenceenvironment.png  used on input line 776.
-(pdftex.def)             Requested size: 345.0pt x 251.17665pt.
+:tex2html_wrap_inline2257:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[72]
 
-Overfull \hbox (15.0pt too wide) in paragraph at lines 776--777
-[][] 
- []
-
-
-:tex2html_wrap2232:lthtmlCropMarkHeight:=257.17665pt
-
-:tex2html_wrap2232:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[103 <./interferenceenvironment.png>]
-
-! LaTeX Error: Unknown graphics extension: .gif.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.783 \includegraphics[width=\linewidth]{sin.gif}
-                                                 %
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
-:tex2html_wrap2237:lthtmlCropMarkHeight:=6.0pt
-
-:tex2html_wrap2237:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[104]
-
-! LaTeX Error: Unknown graphics extension: .gif.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.789 ...udegraphics[width=\linewidth]{rician.gif}
-                                                  %
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
-:tex2html_wrap2241:lthtmlCropMarkHeight:=6.0pt
-
-:tex2html_wrap2241:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[105]
-<fadedsinesignal.png, id=476, 785.93625pt x 147.55125pt>
-File: fadedsinesignal.png Graphic file (type png)
-<use fadedsinesignal.png>
-Package pdftex.def Info: fadedsinesignal.png  used on input line 796.
-(pdftex.def)             Requested size: 345.0pt x 64.7719pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 796--797
-[][] 
- []
-
-
-:tex2html_wrap2246:lthtmlCropMarkHeight:=70.7719pt
-
-:tex2html_wrap2246:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[106 <./fadedsinesignal.png>]
-
-:tex2html_wrap_indisplay2249:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_indisplay2249:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[107]
-
-:tex2html_wrap_indisplay2250:lthtmlCropMarkHeight:=19.04366pt
-
-:tex2html_wrap_indisplay2250:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[108]
-
-:tex2html_wrap_inline2254:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2254:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[109]
-
-:tex2html_wrap_indisplay2257:lthtmlCropMarkHeight:=23.41476pt
-
-:tex2html_wrap_indisplay2257:lthtmlCropMarkDepth:=9.50012pt:1ex:=4.30554pt
-[110]
-
-:tex2html_wrap_inline2259:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_inline2259:lthtmlCropMarkHeight:=12.94444pt
 
 :tex2html_wrap_inline2259:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[73]
+
+:tex2html_wrap_inline2265:lthtmlCropMarkHeight:=14.14003pt
+
+:tex2html_wrap_inline2265:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[74]
+
+:tex2html_wrap_inline2267:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2267:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[75]
+
+:tex2html_wrap_indisplay2269:lthtmlCropMarkHeight:=19.20952pt
+
+:tex2html_wrap_indisplay2269:lthtmlCropMarkDepth:=8.3595pt:1ex:=4.30554pt
+[76]
+
+:tex2html_wrap_indisplay2270:lthtmlCropMarkHeight:=7.05554pt
+
+:tex2html_wrap_indisplay2270:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[77]
+
+:tex2html_wrap_inline2272:lthtmlCropMarkHeight:=12.44444pt
+
+:tex2html_wrap_inline2272:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[78]
+
+:tex2html_wrap_inline2276:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2276:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[79]
+
+:tex2html_wrap_inline2283:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2283:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[80]
+
+:tex2html_wrap_inline2290:lthtmlCropMarkHeight:=10.30554pt
+
+:tex2html_wrap_inline2290:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[81]
+
+:tex2html_wrap_inline2296:lthtmlCropMarkHeight:=12.44444pt
+
+:tex2html_wrap_inline2296:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[82]
+
+:tex2html_wrap_inline2298:lthtmlCropMarkHeight:=12.44444pt
+
+:tex2html_wrap_inline2298:lthtmlCropMarkDepth:=1.35971pt:1ex:=4.30554pt
+[83]
+
+:tex2html_wrap_inline2304:lthtmlCropMarkHeight:=12.44444pt
+
+:tex2html_wrap_inline2304:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[84]
+
+:tex2html_wrap_inline2312:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2312:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[85]
+
+:tex2html_wrap_inline2314:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2314:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[86]
+
+:tex2html_wrap_indisplay2316:lthtmlCropMarkHeight:=14.7175pt
+
+:tex2html_wrap_indisplay2316:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[87]
+
+:tex2html_wrap_inline2318:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2318:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[88]
+
+:tex2html_wrap_inline2320:lthtmlCropMarkHeight:=10.30554pt
+
+:tex2html_wrap_inline2320:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[89]
+
+:tex2html_wrap_indisplay2340:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_indisplay2340:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[90]
+
+:tex2html_wrap_indisplay2341:lthtmlCropMarkHeight:=19.04366pt
+
+:tex2html_wrap_indisplay2341:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[91]
+
+:tex2html_wrap_inline2345:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2345:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[92]
+
+:tex2html_wrap_indisplay2348:lthtmlCropMarkHeight:=23.41476pt
+
+:tex2html_wrap_indisplay2348:lthtmlCropMarkDepth:=9.50012pt:1ex:=4.30554pt
+[93]
+
+:tex2html_wrap_inline2350:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2350:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[94]
+
+:tex2html_wrap_inline2369:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2369:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[95]
+
+:tex2html_wrap_inline2371:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2371:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[96]
+
+:tex2html_wrap_inline2374:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2374:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[97]
+
+:tex2html_wrap_inline2376:lthtmlCropMarkHeight:=16.09998pt
+
+:tex2html_wrap_inline2376:lthtmlCropMarkDepth:=3.44841pt:1ex:=4.30554pt
+[98]
+
+:tex2html_wrap_inline2380:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2380:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[99]
+
+:tex2html_wrap_inline2382:lthtmlCropMarkHeight:=16.09998pt
+
+:tex2html_wrap_inline2382:lthtmlCropMarkDepth:=3.44841pt:1ex:=4.30554pt
+[100]
+
+:tex2html_wrap_inline2384:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2384:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[101]
+
+:tex2html_wrap_inline2386:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2386:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[102]
+
+:tex2html_wrap_indisplay2388:lthtmlCropMarkHeight:=23.59833pt
+
+:tex2html_wrap_indisplay2388:lthtmlCropMarkDepth:=6.85951pt:1ex:=4.30554pt
+[103]
+
+:tex2html_wrap_indisplay2390:lthtmlCropMarkHeight:=23.59833pt
+
+:tex2html_wrap_indisplay2390:lthtmlCropMarkDepth:=6.85951pt:1ex:=4.30554pt
+[104]
+
+:tex2html_wrap_inline2394:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2394:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[105]
+
+:tex2html_wrap_inline2398:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2398:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[106]
+
+:tex2html_wrap_inline2407:lthtmlCropMarkHeight:=14.14003pt
+
+:tex2html_wrap_inline2407:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[107]
+
+:tex2html_wrap_inline2409:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2409:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[108]
+
+:tex2html_wrap_inline2410:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2410:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[109]
+
+:tex2html_wrap_indisplay2412:lthtmlCropMarkHeight:=20.9051pt
+
+:tex2html_wrap_indisplay2412:lthtmlCropMarkDepth:=9.50012pt:1ex:=4.30554pt
+[110]
+
+:tex2html_wrap_indisplay2414:lthtmlCropMarkHeight:=14.64003pt
+
+:tex2html_wrap_indisplay2414:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [111]
-<MIMO.png, id=504, 423.08063pt x 318.43968pt>
-File: MIMO.png Graphic file (type png)
-<use MIMO.png>
-Package pdftex.def Info: MIMO.png  used on input line 833.
-(pdftex.def)             Requested size: 345.0pt x 259.67911pt.
 
-Overfull \hbox (15.0pt too wide) in paragraph at lines 833--834
-[][] 
- []
+:tex2html_wrap_inline2416:lthtmlCropMarkHeight:=10.30554pt
 
+:tex2html_wrap_inline2416:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[112]
 
-:tex2html_wrap2267:lthtmlCropMarkHeight:=265.67911pt
+:tex2html_wrap_inline2418:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap2267:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[112 <./MIMO.png (PNG copy)>]
-
-! LaTeX Error: Unknown graphics extension: .gif.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.840 ...egraphics[width=\linewidth]{highfreq.gif}
-                                                  %
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
-:tex2html_wrap2272:lthtmlCropMarkHeight:=6.0pt
-
-:tex2html_wrap2272:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_inline2418:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
 [113]
 
-! LaTeX Error: Unknown graphics extension: .gif.
+:tex2html_wrap_inline2420:lthtmlCropMarkHeight:=12.83331pt
 
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.846 ...degraphics[width=\linewidth]{lowfreq.gif}
-                                                  %
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
-:tex2html_wrap2276:lthtmlCropMarkHeight:=6.0pt
-
-:tex2html_wrap2276:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+:tex2html_wrap_inline2420:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [114]
 
-:tex2html_wrap_inline2281:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_indisplay2422:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2281:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2422:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [115]
 
-:tex2html_wrap_inline2283:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2423:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2283:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2423:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [116]
-<tappimarssi.jpg, id=526, 656.4525pt x 492.84125pt>
-File: tappimarssi.jpg Graphic file (type jpg)
-<use tappimarssi.jpg>
-Package pdftex.def Info: tappimarssi.jpg  used on input line 867.
-(pdftex.def)             Requested size: 345.0pt x 259.01625pt.
 
-Overfull \hbox (15.0pt too wide) in paragraph at lines 867--868
-[][] 
- []
+:tex2html_wrap_indisplay2429:lthtmlCropMarkHeight:=13.5pt
 
+:tex2html_wrap_indisplay2429:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[117]
 
-:tex2html_wrap2284:lthtmlCropMarkHeight:=265.01625pt
+:tex2html_wrap_indisplay2430:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap2284:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[117 <./tappimarssi.jpg>]
-
-:tex2html_wrap_inline2287:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2287:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2430:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [118]
 
-:tex2html_wrap_inline2289:lthtmlCropMarkHeight:=16.09998pt
+:tex2html_wrap_indisplay2436:lthtmlCropMarkHeight:=15.06111pt
 
-:tex2html_wrap_inline2289:lthtmlCropMarkDepth:=3.44841pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2436:lthtmlCropMarkDepth:=2.6666pt:1ex:=4.30554pt
 [119]
 
-:tex2html_wrap_inline2293:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_indisplay2438:lthtmlCropMarkHeight:=24.28339pt
 
-:tex2html_wrap_inline2293:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2438:lthtmlCropMarkDepth:=12.67783pt:1ex:=4.30554pt
 [120]
 
-:tex2html_wrap_inline2295:lthtmlCropMarkHeight:=16.09998pt
+:tex2html_wrap_indisplay2439:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2295:lthtmlCropMarkDepth:=3.44841pt:1ex:=4.30554pt
+:tex2html_wrap_indisplay2439:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
 [121]
 
-:tex2html_wrap_inline2297:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2443:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline2297:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+:tex2html_wrap_inline2443:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
 [122]
 
-:tex2html_wrap_inline2299:lthtmlCropMarkHeight:=12.83331pt
-
-:tex2html_wrap_inline2299:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[123]
-
-:tex2html_wrap_indisplay2301:lthtmlCropMarkHeight:=23.59833pt
-
-:tex2html_wrap_indisplay2301:lthtmlCropMarkDepth:=6.85951pt:1ex:=4.30554pt
-[124]
-
-:tex2html_wrap_indisplay2303:lthtmlCropMarkHeight:=23.59833pt
-
-:tex2html_wrap_indisplay2303:lthtmlCropMarkDepth:=6.85951pt:1ex:=4.30554pt
-[125]
-
-:tex2html_wrap_inline2307:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2307:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[126]
-
-:tex2html_wrap_inline2311:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2311:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[127]
-<signal.jpg, id=573, 501.875pt x 376.40625pt>
-File: signal.jpg Graphic file (type jpg)
-<use signal.jpg>
-Package pdftex.def Info: signal.jpg  used on input line 936.
-(pdftex.def)             Requested size: 345.0pt x 258.76141pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 936--937
-[][] 
- []
-
-
-:tex2html_wrap2315:lthtmlCropMarkHeight:=264.76141pt
-
-:tex2html_wrap2315:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[128 <./signal.jpg>]
-<filtered.jpg, id=578, 501.875pt x 376.40625pt>
-File: filtered.jpg Graphic file (type jpg)
-<use filtered.jpg>
-Package pdftex.def Info: filtered.jpg  used on input line 942.
-(pdftex.def)             Requested size: 345.0pt x 258.76141pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 942--943
-[][] 
- []
-
-
-:tex2html_wrap2319:lthtmlCropMarkHeight:=264.76141pt
-
-:tex2html_wrap2319:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[129 <./filtered.jpg>]
-
-:tex2html_wrap_inline2322:lthtmlCropMarkHeight:=14.14003pt
-
-:tex2html_wrap_inline2322:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[130]
-
-:tex2html_wrap_inline2324:lthtmlCropMarkHeight:=12.83331pt
-
-:tex2html_wrap_inline2324:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[131]
-
-:tex2html_wrap_inline2325:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2325:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[132]
-
-:tex2html_wrap_indisplay2327:lthtmlCropMarkHeight:=20.9051pt
-
-:tex2html_wrap_indisplay2327:lthtmlCropMarkDepth:=9.50012pt:1ex:=4.30554pt
-[133]
-
-:tex2html_wrap_indisplay2329:lthtmlCropMarkHeight:=14.64003pt
-
-:tex2html_wrap_indisplay2329:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[134]
-
-:tex2html_wrap_inline2331:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_inline2331:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[135]
-
-:tex2html_wrap_inline2333:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_inline2333:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[136]
-
-:tex2html_wrap_inline2335:lthtmlCropMarkHeight:=12.83331pt
-
-:tex2html_wrap_inline2335:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[137]
-
-:tex2html_wrap_indisplay2337:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_indisplay2337:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[138]
-
-:tex2html_wrap_indisplay2338:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_indisplay2338:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[139]
-<voronoionsphere.png, id=626, 423.08063pt x 318.43968pt>
-File: voronoionsphere.png Graphic file (type png)
-<use voronoionsphere.png>
-Package pdftex.def Info: voronoionsphere.png  used on input line 1011.
-(pdftex.def)             Requested size: 345.0pt x 259.67911pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 1011--1012
-[][] 
- []
-
-
-:tex2html_wrap2340:lthtmlCropMarkHeight:=265.67911pt
-
-:tex2html_wrap2340:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[140 <./voronoionsphere.png (PNG copy)>]
-
-:tex2html_wrap_indisplay2345:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_indisplay2345:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[141]
-
-:tex2html_wrap_indisplay2346:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_indisplay2346:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[142]
-
-:tex2html_wrap_indisplay2352:lthtmlCropMarkHeight:=15.06111pt
-
-:tex2html_wrap_indisplay2352:lthtmlCropMarkDepth:=2.6666pt:1ex:=4.30554pt
-[143]
-
-:tex2html_wrap_indisplay2354:lthtmlCropMarkHeight:=24.28339pt
-
-:tex2html_wrap_indisplay2354:lthtmlCropMarkDepth:=12.67783pt:1ex:=4.30554pt
-[144]
-
-:tex2html_wrap_indisplay2355:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_indisplay2355:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[145]
-
-:tex2html_wrap_inline2359:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_inline2359:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[146]
-
-:tex2html_wrap_inline2361:lthtmlCropMarkHeight:=12.83331pt
-
-:tex2html_wrap_inline2361:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[147]
-<rectangletrain.png, id=660, 602.25pt x 451.6875pt>
-File: rectangletrain.png Graphic file (type png)
-<use rectangletrain.png>
-Package pdftex.def Info: rectangletrain.png  used on input line 1063.
-(pdftex.def)             Requested size: 345.0pt x 258.76027pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 1063--1064
-[][] 
- []
-
-
-:tex2html_wrap2366:lthtmlCropMarkHeight:=264.76027pt
-
-:tex2html_wrap2366:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[148 <./rectangletrain.png>]
-
-:tex2html_wrap_inline2369:lthtmlCropMarkHeight:=12.88586pt
-
-:tex2html_wrap_inline2369:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[149]
-
-:tex2html_wrap_inline2373:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_inline2373:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[150]
-
-:tex2html_wrap_inline2375:lthtmlCropMarkHeight:=12.94444pt
-
-:tex2html_wrap_inline2375:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[151]
-
-:tex2html_wrap_indisplay2379:lthtmlCropMarkHeight:=56.50047pt
-
-:tex2html_wrap_indisplay2379:lthtmlCropMarkDepth:=45.50047pt:1ex:=4.30554pt
-[152]
-<homographydrawing.png, id=682, 401.5pt x 205.568pt>
-File: homographydrawing.png Graphic file (type png)
-<use homographydrawing.png>
-Package pdftex.def Info: homographydrawing.png  used on input line 1105.
-(pdftex.def)             Requested size: 345.0pt x 176.65327pt.
-
-Overfull \hbox (15.0pt too wide) in paragraph at lines 1105--1106
-[][] 
- []
-
-
-:tex2html_wrap2380:lthtmlCropMarkHeight:=182.65327pt
-
-:tex2html_wrap2380:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[153 <./homographydrawing.png>]
-
-! LaTeX Error: Unknown graphics extension: .gif.
-
-See the LaTeX manual or LaTeX Companion for explanation.
-Type  H <return>  for immediate help.
- ...                                              
-                                                  
-l.1111 ...udegraphics[width=\linewidth]{gifu2.gif}
-                                                  %
-Try typing  <return>  to proceed.
-If that doesn't work, type  X <return>  to quit.
-
-
-:tex2html_wrap2381:lthtmlCropMarkHeight:=6.0pt
-
-:tex2html_wrap2381:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[154]
-
-:tex2html_wrap_indisplay2386:lthtmlCropMarkHeight:=20.26508pt
-
-:tex2html_wrap_indisplay2386:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[155]
-
-:tex2html_wrap_inline2388:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2388:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[156]
-
-:tex2html_wrap_inline2392:lthtmlCropMarkHeight:=12.94444pt
-
-:tex2html_wrap_inline2392:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[157]
-
-:tex2html_wrap_indisplay2393:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_indisplay2393:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
-[158]
-
-:tex2html_wrap_indisplay2394:lthtmlCropMarkHeight:=21.644pt
-
-:tex2html_wrap_indisplay2394:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[159]
-
-:tex2html_wrap_indisplay2395:lthtmlCropMarkHeight:=20.26508pt
-
-:tex2html_wrap_indisplay2395:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[160]
-
-:tex2html_wrap_indisplay2402:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_indisplay2402:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[161]
-
-:tex2html_wrap_indisplay2403:lthtmlCropMarkHeight:=20.26508pt
-
-:tex2html_wrap_indisplay2403:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[162]
-
-:tex2html_wrap_indisplay2404:lthtmlCropMarkHeight:=20.26508pt
-
-:tex2html_wrap_indisplay2404:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[163]
-
-:tex2html_wrap_indisplay2405:lthtmlCropMarkHeight:=22.27892pt
-
-:tex2html_wrap_indisplay2405:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[164]
-
-:tex2html_wrap_indisplay2406:lthtmlCropMarkHeight:=22.27892pt
-
-:tex2html_wrap_indisplay2406:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[165]
-
-:tex2html_wrap_inline2408:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2408:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[166]
-
-:tex2html_wrap_indisplay2410:lthtmlCropMarkHeight:=20.26508pt
-
-:tex2html_wrap_indisplay2410:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[167]
-
-:tex2html_wrap_inline2414:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_inline2414:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[168]
-
-:tex2html_wrap_inline2416:lthtmlCropMarkHeight:=14.14003pt
-
-:tex2html_wrap_inline2416:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[169]
-
-:tex2html_wrap_indisplay2417:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_indisplay2417:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[170]
-
-:tex2html_wrap_indisplay2418:lthtmlCropMarkHeight:=33.90016pt
-
-:tex2html_wrap_indisplay2418:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[171]
-
-:tex2html_wrap_indisplay2419:lthtmlCropMarkHeight:=33.90016pt
-
-:tex2html_wrap_indisplay2419:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
-[172]
-
-:tex2html_wrap_inline2421:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2421:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[173]
-
-:tex2html_wrap_indisplay2423:lthtmlCropMarkHeight:=22.51328pt
-
-:tex2html_wrap_indisplay2423:lthtmlCropMarkDepth:=8.80396pt:1ex:=4.30554pt
-[174]
-
-:tex2html_wrap_inline2425:lthtmlCropMarkHeight:=12.44444pt
-
-:tex2html_wrap_inline2425:lthtmlCropMarkDepth:=1.35971pt:1ex:=4.30554pt
-[175]
-
-:tex2html_wrap_inline2427:lthtmlCropMarkHeight:=12.94444pt
-
-:tex2html_wrap_inline2427:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[176]
-
-:tex2html_wrap_inline2429:lthtmlCropMarkHeight:=12.94444pt
-
-:tex2html_wrap_inline2429:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[177]
-
-:tex2html_wrap_inline2431:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2431:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[178]
-
-:tex2html_wrap_inline2433:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2433:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[179]
-
-:tex2html_wrap_inline2435:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2435:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[180]
-
-:tex2html_wrap_inline2437:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_inline2437:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[181]
-
-:tex2html_wrap_inline2439:lthtmlCropMarkHeight:=10.30554pt
-
-:tex2html_wrap_inline2439:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[182]
-
-:tex2html_wrap_inline2443:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2443:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[183]
-
-:tex2html_wrap_inline2445:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2445:lthtmlCropMarkHeight:=12.83331pt
 
 :tex2html_wrap_inline2445:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[184]
+[123]
 
-:tex2html_wrap_inline2447:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2452:lthtmlCropMarkHeight:=12.88586pt
 
-:tex2html_wrap_inline2447:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[185]
+:tex2html_wrap_inline2452:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[124]
 
-:tex2html_wrap_inline2449:lthtmlCropMarkHeight:=12.44444pt
+:tex2html_wrap_inline2456:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline2449:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
-[186]
+:tex2html_wrap_inline2456:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[125]
 
-:tex2html_wrap_inline2451:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2458:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_inline2451:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[187]
+:tex2html_wrap_inline2458:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[126]
 
-:tex2html_wrap_inline2453:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_indisplay2462:lthtmlCropMarkHeight:=56.50047pt
 
-:tex2html_wrap_inline2453:lthtmlCropMarkDepth:=0.39098pt:1ex:=4.30554pt
-[188]
+:tex2html_wrap_indisplay2462:lthtmlCropMarkDepth:=45.50047pt:1ex:=4.30554pt
+[127]
 
-:tex2html_wrap_inline2455:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_indisplay2467:lthtmlCropMarkHeight:=20.26508pt
 
-:tex2html_wrap_inline2455:lthtmlCropMarkDepth:=0.39098pt:1ex:=4.30554pt
-[189]
+:tex2html_wrap_indisplay2467:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[128]
 
-:tex2html_wrap_inline2459:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2469:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2459:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
-[190]
+:tex2html_wrap_inline2469:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[129]
 
-:tex2html_wrap_inline2461:lthtmlCropMarkHeight:=10.30554pt
+:tex2html_wrap_inline2473:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_inline2461:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
-[191]
+:tex2html_wrap_inline2473:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[130]
 
-:tex2html_wrap_inline2464:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2474:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline2464:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[192]
+:tex2html_wrap_indisplay2474:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
+[131]
 
-:tex2html_wrap_inline2466:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2475:lthtmlCropMarkHeight:=21.644pt
 
-:tex2html_wrap_inline2466:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[193]
+:tex2html_wrap_indisplay2475:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[132]
 
-:tex2html_wrap_inline2468:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2476:lthtmlCropMarkHeight:=20.26508pt
 
-:tex2html_wrap_inline2468:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[194]
+:tex2html_wrap_indisplay2476:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[133]
 
-:tex2html_wrap_inline2470:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_indisplay2483:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline2470:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[195]
+:tex2html_wrap_indisplay2483:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[134]
 
-:tex2html_wrap_indisplay2472:lthtmlCropMarkHeight:=21.65013pt
+:tex2html_wrap_indisplay2484:lthtmlCropMarkHeight:=20.26508pt
 
-:tex2html_wrap_indisplay2472:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
-[196]
+:tex2html_wrap_indisplay2484:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[135]
 
-:tex2html_wrap_inline2474:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2485:lthtmlCropMarkHeight:=20.26508pt
 
-:tex2html_wrap_inline2474:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[197]
+:tex2html_wrap_indisplay2485:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[136]
 
-:tex2html_wrap_indisplay2475:lthtmlCropMarkHeight:=14.64003pt
+:tex2html_wrap_indisplay2486:lthtmlCropMarkHeight:=22.27892pt
 
-:tex2html_wrap_indisplay2475:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[198]
+:tex2html_wrap_indisplay2486:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[137]
 
-:tex2html_wrap_indisplay2476:lthtmlCropMarkHeight:=21.65013pt
+:tex2html_wrap_indisplay2487:lthtmlCropMarkHeight:=22.27892pt
 
-:tex2html_wrap_indisplay2476:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
-[199]
+:tex2html_wrap_indisplay2487:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[138]
 
-:tex2html_wrap_indisplay2477:lthtmlCropMarkHeight:=21.65013pt
+:tex2html_wrap_inline2489:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_indisplay2477:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
-[200]
+:tex2html_wrap_inline2489:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[139]
 
-:tex2html_wrap_inline2479:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_indisplay2491:lthtmlCropMarkHeight:=20.26508pt
 
-:tex2html_wrap_inline2479:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[201]
+:tex2html_wrap_indisplay2491:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[140]
 
-:tex2html_wrap_inline2481:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_inline2495:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline2481:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[202]
+:tex2html_wrap_inline2495:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[141]
 
-:tex2html_wrap_indisplay2483:lthtmlCropMarkHeight:=14.64003pt
+:tex2html_wrap_inline2497:lthtmlCropMarkHeight:=14.14003pt
 
-:tex2html_wrap_indisplay2483:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[203]
+:tex2html_wrap_inline2497:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[142]
 
-:tex2html_wrap_inline2485:lthtmlCropMarkHeight:=14.14003pt
+:tex2html_wrap_indisplay2498:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline2485:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[204]
+:tex2html_wrap_indisplay2498:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[143]
 
-:tex2html_wrap_inline2487:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2499:lthtmlCropMarkHeight:=33.90016pt
 
-:tex2html_wrap_inline2487:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[205]
+:tex2html_wrap_indisplay2499:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[144]
 
-:tex2html_wrap_indisplay2493:lthtmlCropMarkHeight:=21.65013pt
+:tex2html_wrap_indisplay2500:lthtmlCropMarkHeight:=33.90016pt
 
-:tex2html_wrap_indisplay2493:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
-[206]
+:tex2html_wrap_indisplay2500:lthtmlCropMarkDepth:=7.0pt:1ex:=4.30554pt
+[145]
 
-:tex2html_wrap_inline2495:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2502:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2495:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[207]
+:tex2html_wrap_inline2502:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[146]
 
-:tex2html_wrap_inline2497:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_indisplay2504:lthtmlCropMarkHeight:=22.51328pt
 
-:tex2html_wrap_inline2497:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[208]
+:tex2html_wrap_indisplay2504:lthtmlCropMarkDepth:=8.80396pt:1ex:=4.30554pt
+[147]
 
-:tex2html_wrap_inline2499:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2506:lthtmlCropMarkHeight:=12.44444pt
 
-:tex2html_wrap_inline2499:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[209]
+:tex2html_wrap_inline2506:lthtmlCropMarkDepth:=1.35971pt:1ex:=4.30554pt
+[148]
 
-:tex2html_wrap_indisplay2500:lthtmlCropMarkHeight:=14.64003pt
+:tex2html_wrap_inline2508:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_indisplay2500:lthtmlCropMarkDepth:=3.50006pt:1ex:=4.30554pt
-[210]
+:tex2html_wrap_inline2508:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[149]
 
-:tex2html_wrap_indisplay2501:lthtmlCropMarkHeight:=21.65013pt
+:tex2html_wrap_inline2510:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_indisplay2501:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
-[211]
-
-:tex2html_wrap_indisplay2502:lthtmlCropMarkHeight:=21.65013pt
-
-:tex2html_wrap_indisplay2502:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
-[212]
-
-:tex2html_wrap_indisplay2503:lthtmlCropMarkHeight:=21.65013pt
-
-:tex2html_wrap_indisplay2503:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
-[213]
-
-:tex2html_wrap_inline2505:lthtmlCropMarkHeight:=13.5pt
-
-:tex2html_wrap_inline2505:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[214]
+:tex2html_wrap_inline2510:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[150]
 
 :tex2html_wrap_inline2512:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2512:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
-[215]
+:tex2html_wrap_inline2512:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[151]
 
-:tex2html_wrap_inline2515:lthtmlCropMarkHeight:=12.83331pt
+:tex2html_wrap_inline2514:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2515:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
-[216]
+:tex2html_wrap_inline2514:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[152]
 
-:tex2html_wrap_inline2517:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2516:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_inline2517:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[217]
+:tex2html_wrap_inline2516:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[153]
 
-:tex2html_wrap_inline2519:lthtmlCropMarkHeight:=13.5pt
+:tex2html_wrap_inline2518:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline2519:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
-[218]
+:tex2html_wrap_inline2518:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[154]
 
-:tex2html_wrap_inline2521:lthtmlCropMarkHeight:=12.94444pt
+:tex2html_wrap_inline2520:lthtmlCropMarkHeight:=10.30554pt
 
-:tex2html_wrap_inline2521:lthtmlCropMarkDepth:=0.39098pt:1ex:=4.30554pt
-[219]
+:tex2html_wrap_inline2520:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[155]
 
-:tex2html_wrap_indisplay2522:lthtmlCropMarkHeight:=22.51393pt
+:tex2html_wrap_inline2524:lthtmlCropMarkHeight:=13.5pt
 
-:tex2html_wrap_indisplay2522:lthtmlCropMarkDepth:=12.67783pt:1ex:=4.30554pt
-[220]
+:tex2html_wrap_inline2524:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[156]
 
-:tex2html_wrap_indisplay2523:lthtmlCropMarkHeight:=22.51393pt
+:tex2html_wrap_inline2526:lthtmlCropMarkHeight:=12.94444pt
 
-:tex2html_wrap_indisplay2523:lthtmlCropMarkDepth:=12.67783pt:1ex:=4.30554pt
-[221]
+:tex2html_wrap_inline2526:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[157]
+
+:tex2html_wrap_inline2528:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2528:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[158]
+
+:tex2html_wrap_inline2530:lthtmlCropMarkHeight:=12.44444pt
+
+:tex2html_wrap_inline2530:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
+[159]
+
+:tex2html_wrap_inline2532:lthtmlCropMarkHeight:=12.94444pt
+
+:tex2html_wrap_inline2532:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[160]
+
+:tex2html_wrap_inline2534:lthtmlCropMarkHeight:=12.94444pt
+
+:tex2html_wrap_inline2534:lthtmlCropMarkDepth:=0.39098pt:1ex:=4.30554pt
+[161]
+
+:tex2html_wrap_inline2536:lthtmlCropMarkHeight:=12.94444pt
+
+:tex2html_wrap_inline2536:lthtmlCropMarkDepth:=0.39098pt:1ex:=4.30554pt
+[162]
+
+:tex2html_wrap_inline2540:lthtmlCropMarkHeight:=12.94444pt
+
+:tex2html_wrap_inline2540:lthtmlCropMarkDepth:=0.0pt:1ex:=4.30554pt
+[163]
+
+:tex2html_wrap_inline2542:lthtmlCropMarkHeight:=10.30554pt
+
+:tex2html_wrap_inline2542:lthtmlCropMarkDepth:=1.94444pt:1ex:=4.30554pt
+[164]
+
+:tex2html_wrap_inline2545:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2545:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[165]
+
+:tex2html_wrap_inline2547:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2547:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[166]
+
+:tex2html_wrap_inline2549:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2549:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[167]
+
+:tex2html_wrap_inline2551:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2551:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[168]
+
+:tex2html_wrap_indisplay2553:lthtmlCropMarkHeight:=21.65013pt
+
+:tex2html_wrap_indisplay2553:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
+[169]
+
+:tex2html_wrap_inline2555:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2555:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[170]
+
+:tex2html_wrap_indisplay2556:lthtmlCropMarkHeight:=14.64003pt
+
+:tex2html_wrap_indisplay2556:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[171]
+
+:tex2html_wrap_indisplay2557:lthtmlCropMarkHeight:=21.65013pt
+
+:tex2html_wrap_indisplay2557:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
+[172]
+
+:tex2html_wrap_indisplay2558:lthtmlCropMarkHeight:=21.65013pt
+
+:tex2html_wrap_indisplay2558:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
+[173]
+
+:tex2html_wrap_inline2560:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2560:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[174]
+
+:tex2html_wrap_inline2562:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2562:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[175]
+
+:tex2html_wrap_indisplay2564:lthtmlCropMarkHeight:=14.64003pt
+
+:tex2html_wrap_indisplay2564:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[176]
+
+:tex2html_wrap_inline2566:lthtmlCropMarkHeight:=14.14003pt
+
+:tex2html_wrap_inline2566:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[177]
+
+:tex2html_wrap_inline2568:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2568:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[178]
+
+:tex2html_wrap_indisplay2574:lthtmlCropMarkHeight:=21.65013pt
+
+:tex2html_wrap_indisplay2574:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
+[179]
+
+:tex2html_wrap_inline2576:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2576:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[180]
+
+:tex2html_wrap_inline2578:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2578:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[181]
+
+:tex2html_wrap_inline2580:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2580:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[182]
+
+:tex2html_wrap_indisplay2581:lthtmlCropMarkHeight:=14.64003pt
+
+:tex2html_wrap_indisplay2581:lthtmlCropMarkDepth:=3.50006pt:1ex:=4.30554pt
+[183]
+
+:tex2html_wrap_indisplay2582:lthtmlCropMarkHeight:=21.65013pt
+
+:tex2html_wrap_indisplay2582:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
+[184]
+
+:tex2html_wrap_indisplay2583:lthtmlCropMarkHeight:=21.65013pt
+
+:tex2html_wrap_indisplay2583:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
+[185]
+
+:tex2html_wrap_indisplay2584:lthtmlCropMarkHeight:=21.65013pt
+
+:tex2html_wrap_indisplay2584:lthtmlCropMarkDepth:=9.11122pt:1ex:=4.30554pt
+[186]
+
+:tex2html_wrap_inline2586:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2586:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[187]
+
+:tex2html_wrap_inline2593:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2593:lthtmlCropMarkDepth:=2.86108pt:1ex:=4.30554pt
+[188]
+
+:tex2html_wrap_inline2596:lthtmlCropMarkHeight:=12.83331pt
+
+:tex2html_wrap_inline2596:lthtmlCropMarkDepth:=1.49998pt:1ex:=4.30554pt
+[189]
+
+:tex2html_wrap_inline2598:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2598:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[190]
+
+:tex2html_wrap_inline2600:lthtmlCropMarkHeight:=13.5pt
+
+:tex2html_wrap_inline2600:lthtmlCropMarkDepth:=2.5pt:1ex:=4.30554pt
+[191]
+
+:tex2html_wrap_inline2602:lthtmlCropMarkHeight:=12.94444pt
+
+:tex2html_wrap_inline2602:lthtmlCropMarkDepth:=0.39098pt:1ex:=4.30554pt
+[192]
+
+:tex2html_wrap_indisplay2603:lthtmlCropMarkHeight:=22.51393pt
+
+:tex2html_wrap_indisplay2603:lthtmlCropMarkDepth:=12.67783pt:1ex:=4.30554pt
+[193]
+
+:tex2html_wrap_indisplay2604:lthtmlCropMarkHeight:=22.51393pt
+
+:tex2html_wrap_indisplay2604:lthtmlCropMarkDepth:=12.67783pt:1ex:=4.30554pt
+[194]
 
 Package amsmath Warning: Foreign command \atop;
 (amsmath)                \frac or \genfrac should be used instead
-(amsmath)                 on input line 1525.
+(amsmath)                 on input line 1363.
 
 
-:tex2html_wrap_indisplay2524:lthtmlCropMarkHeight:=27.9001pt
+:tex2html_wrap_indisplay2605:lthtmlCropMarkHeight:=27.9001pt
 
-:tex2html_wrap_indisplay2524:lthtmlCropMarkDepth:=12.67783pt:1ex:=4.30554pt
-[222]
+:tex2html_wrap_indisplay2605:lthtmlCropMarkDepth:=12.67783pt:1ex:=4.30554pt
+[195]
 
-:tex2html_wrap_indisplay2525:lthtmlCropMarkHeight:=24.36115pt
+:tex2html_wrap_indisplay2606:lthtmlCropMarkHeight:=24.36115pt
 
-:tex2html_wrap_indisplay2525:lthtmlCropMarkDepth:=13.02782pt:1ex:=4.30554pt
-[223]
+:tex2html_wrap_indisplay2606:lthtmlCropMarkDepth:=13.02782pt:1ex:=4.30554pt
+[196]
 
-:tex2html_wrap_inline2527:lthtmlCropMarkHeight:=17.50008pt
+:tex2html_wrap_inline2608:lthtmlCropMarkHeight:=17.50008pt
 
-:tex2html_wrap_inline2527:lthtmlCropMarkDepth:=6.50009pt:1ex:=4.30554pt
-[224]
+:tex2html_wrap_inline2608:lthtmlCropMarkDepth:=6.50009pt:1ex:=4.30554pt
+[197]
 
-:tex2html_wrap_inline2529:lthtmlCropMarkHeight:=12.88889pt
+:tex2html_wrap_inline2610:lthtmlCropMarkHeight:=12.88889pt
 
-:tex2html_wrap_inline2529:lthtmlCropMarkDepth:=0.39098pt:1ex:=4.30554pt
-[225] (./images.aux)
+:tex2html_wrap_inline2610:lthtmlCropMarkDepth:=0.39098pt:1ex:=4.30554pt
+[198] (./images.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -1863,12 +1440,12 @@ Package rerunfilecheck Info: File `images.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 12269 strings out of 474222
- 189562 string characters out of 5748734
+ 11868 strings out of 475509
+ 180385 string characters out of 5776664
  1933975 words of memory out of 5000000
- 34147 multiletter control sequences out of 15000+600000
+ 33569 multiletter control sequences out of 15000+600000
  560695 words of font info for 47 fonts, out of 8000000 for 9000
- 1141 hyphenation exceptions out of 8191
+ 395 hyphenation exceptions out of 8191
  90i,15n,93p,340b,447s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/shar
@@ -1884,10 +1461,10 @@ nts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm
 pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.p
 fb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam7.pfb
 ></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on images.pdf (225 pages, 2338754 bytes).
+Output written on images.pdf (198 pages, 221045 bytes).
 PDF statistics:
- 1114 PDF objects out of 1200 (max. 8388607)
- 820 compressed objects within 9 object streams
- 225 named destinations out of 1000 (max. 500000)
- 101 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 960 PDF objects out of 1000 (max. 8388607)
+ 722 compressed objects within 8 object streams
+ 198 named destinations out of 1000 (max. 500000)
+ 1 words of extra memory for PDF output out of 10000 (max. 10000000)
 

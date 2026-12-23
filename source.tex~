@@ -252,8 +252,8 @@
                    of $P$ at lag $\tau$ has the \htmladdnormallink{Gaussian form}{https://en.wikipedia.org/wiki/Radial_basis_function_kernel}
                    \begin{align*}
                      \label{eq:K_P}
-                     K_{P}(\tau) &= \frac{1}{2} \underbrace{\frac{\pi \lambda p_t^2}{\log(2)}  \left(\frac{h \varphi_{\text{RX}}}{\sin^2(\epsilon)}\right)^2}_{ k\triangleq}  E(H)^2\exp\left\{-\tau^2\underbrace{\frac{v_{\text{sat}}^2\sin^4(\epsilon)}{2 h^2 \varphi_{\text{RX}}^2}}_{D\triangleq } \log(2)\right\} \left(1 + K_H(\tau) \right)   \\
-                     &=\frac{k}{2} \left( 1 + \text{var}(H) \textup{triang}(\tau/\tau_c) \right) \left(E(H)^2\exp\left\{-D\tau^2 \log(2)/2\right\}  \right), \nonumber
+                     K_{P}(\tau) &= \frac{1}{2} \underbrace{\frac{\pi \lambda p_t^2}{\log(2)}  \left(\frac{h \varphi_{\text{RX}}}{\sin^2(\epsilon)}\right)^2}_{ k\triangleq} \left( E(H)^2\exp\left\{-\tau^2\underbrace{\frac{v_{\text{sat}}^2\sin^4(\epsilon)}{2 h^2 \varphi_{\text{RX}}^2}}_{D\triangleq } \log(2)\right\} + K_H(\tau) \right)  \\
+                     &=\frac{k}{2} \left(E(H)^2\exp\left\{-D\tau^2 \log(2)/2\right\} +   \text{var}(H) \text{triang}(\tau/\tau_c) \right), \nonumber
                    \end{align*}
                    where $H \geq 0$ is an i.i.d. deterministic or random fading gain of the typical transmitter. The Gaussian left-hand-side term corresponds to satellite movement and antenna attenuation of the interferers, and the right-hand-side term corresponds to the fading component. The fading autocovariance is modelled using a triangular function with coherence time $\tau_c$ (fading gain separated by a time interval greater than $\tau_c$ is uncorrelated). The parameters $k,D>0$ are constants that depend on $\varphi_{\text{RX}}$, $p_t$, $\epsilon$,  $h$, $v_{\text{sat}}$, and $\lambda$ (analogous derivation for the amplitude in \htmladdnormallink{[2]}{dissertation.pdf}, Section 4.2, and for the Pearson correlation coefficient in a multi-access network \htmladdnormallink{[4]}{https://arxiv.org/pdf/2607.11602}, Eq. (21)). }
                    
